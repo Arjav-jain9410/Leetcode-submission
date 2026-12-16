@@ -77,4 +77,12 @@ Suggestions, feedback, and constructive criticism are always welcome!
 | [0007-reverse-integer](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/0009-palindrome-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+## Array
+|  |
+| ------- |
+| [1920-build-array-from-permutation](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1920-build-array-from-permutation) |
+## Simulation
+|  |
+| ------- |
+| [1920-build-array-from-permutation](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1920-build-array-from-permutation) |
 <!---LeetCode Topics End-->
