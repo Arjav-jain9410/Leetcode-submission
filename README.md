@@ -68,3 +68,11 @@ This is my personal learning journey in Data Structures and Algorithms.
 Suggestions, feedback, and constructive criticism are always welcome!
 
 **Keep Learning. Keep Coding. Keep Growing!** 🚀
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Math
+|  |
+| ------- |
+| [0007-reverse-integer](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/0007-reverse-integer) |
+<!---LeetCode Topics End-->
