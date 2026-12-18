@@ -77,11 +77,13 @@ Suggestions, feedback, and constructive criticism are always welcome!
 | [0007-reverse-integer](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/0009-palindrome-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [1512-number-of-good-pairs](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1512-number-of-good-pairs) |
 ## Array
 |  |
 | ------- |
 | [1470-shuffle-the-array](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1480-running-sum-of-1d-array) |
+| [1512-number-of-good-pairs](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1512-number-of-good-pairs) |
 | [1672-richest-customer-wealth](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1929-concatenation-of-array) |
@@ -98,4 +100,12 @@ Suggestions, feedback, and constructive criticism are always welcome!
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1672-richest-customer-wealth) |
+## Hash Table
+|  |
+| ------- |
+| [1512-number-of-good-pairs](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1512-number-of-good-pairs) |
+## Counting
+|  |
+| ------- |
+| [1512-number-of-good-pairs](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1512-number-of-good-pairs) |
 <!---LeetCode Topics End-->
