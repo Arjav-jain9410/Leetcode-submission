@@ -86,6 +86,7 @@ Suggestions, feedback, and constructive criticism are always welcome!
 | [1470-shuffle-the-array](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1512-number-of-good-pairs) |
+| [1572-matrix-diagonal-sum](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1672-richest-customer-wealth) |
 | [1732-find-the-highest-altitude](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1732-find-the-highest-altitude) |
 | [1920-build-array-from-permutation](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1920-build-array-from-permutation) |
@@ -105,6 +106,7 @@ Suggestions, feedback, and constructive criticism are always welcome!
 |  |
 | ------- |
 | [0832-flipping-an-image](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/0832-flipping-an-image) |
+| [1572-matrix-diagonal-sum](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1672-richest-customer-wealth) |
 ## Hash Table
 |  |
