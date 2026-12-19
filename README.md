@@ -16,8 +16,8 @@ I am currently a first-year B.Tech Computer Science and Engineering student, bui
 
 ## 💻 Languages Used
 
-- C++
-- C (for basic programming practice)
+- java
+- C++ (for basic programming practice)
 
 ## 📚 Topics Covered
 
