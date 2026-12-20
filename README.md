@@ -83,6 +83,7 @@ Suggestions, feedback, and constructive criticism are always welcome!
 |  |
 | ------- |
 | [0832-flipping-an-image](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/0832-flipping-an-image) |
+| [0867-transpose-matrix](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/0867-transpose-matrix) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1470-shuffle-the-array](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1470-shuffle-the-array) |
@@ -97,6 +98,7 @@ Suggestions, feedback, and constructive criticism are always welcome!
 |  |
 | ------- |
 | [0832-flipping-an-image](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/0832-flipping-an-image) |
+| [0867-transpose-matrix](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/0867-transpose-matrix) |
 | [1920-build-array-from-permutation](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1929-concatenation-of-array) |
 ## Prefix Sum
@@ -108,6 +110,7 @@ Suggestions, feedback, and constructive criticism are always welcome!
 |  |
 | ------- |
 | [0832-flipping-an-image](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/0832-flipping-an-image) |
+| [0867-transpose-matrix](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1672-richest-customer-wealth) |
 ## Hash Table
