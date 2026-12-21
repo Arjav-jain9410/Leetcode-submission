@@ -86,6 +86,7 @@ Suggestions, feedback, and constructive criticism are always welcome!
 | [0867-transpose-matrix](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/0867-transpose-matrix) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1431-kids-with-the-greatest-number-of-candies](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1470-shuffle-the-array](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1512-number-of-good-pairs) |
