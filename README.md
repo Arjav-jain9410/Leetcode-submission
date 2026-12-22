@@ -76,6 +76,7 @@ Suggestions, feedback, and constructive criticism are always welcome!
 | ------- |
 | [0007-reverse-integer](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/0009-palindrome-number) |
+| [0989-add-to-array-form-of-integer](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/0989-add-to-array-form-of-integer) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1512-number-of-good-pairs) |
@@ -84,6 +85,7 @@ Suggestions, feedback, and constructive criticism are always welcome!
 | ------- |
 | [0832-flipping-an-image](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/0867-transpose-matrix) |
+| [0989-add-to-array-form-of-integer](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/0989-add-to-array-form-of-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/1431-kids-with-the-greatest-number-of-candies) |
