@@ -83,6 +83,7 @@ Suggestions, feedback, and constructive criticism are always welcome!
 ## Array
 |  |
 | ------- |
+| [0704-binary-search](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/0704-binary-search) |
 | [0832-flipping-an-image](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/0867-transpose-matrix) |
 | [0989-add-to-array-form-of-integer](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/0989-add-to-array-form-of-integer) |
@@ -141,4 +142,8 @@ Suggestions, feedback, and constructive criticism are always welcome!
 |  |
 | ------- |
 | [0832-flipping-an-image](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/0832-flipping-an-image) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/Arjav-jain9410/Leetcode-submission/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
